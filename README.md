@@ -57,7 +57,7 @@ My goal is to leverage my Bachelor’s degree in Cybersecurity and Information A
 <img src="https://img.shields.io/badge/-SSCP-006B3F?&style=for-the-badge&logo=ISC2&logoColor=white" />
 </div>
 
-## Projects
+## 
 - Microsoft Cloud Admin & Security Lab Projects
 - Azure Sentinel Detection Lab
 - SOC Automation Lab
