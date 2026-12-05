@@ -60,6 +60,7 @@ My goal is to leverage my Bachelor’s degree in Cybersecurity and Information A
 
 ## Projects in Progress
 
+- [AWS WAF Defense-in-Depth Lab](projects/aws-waf-defense-in-depth-lab.md) — ALB target health and EC2 bootstrap troubleshooting.
 - [Microsoft Entra ID & Azure Security Lab](projects/entra-azure-security-lab.md) — Graph PowerShell, report-only Conditional Access, Azure Bicep, and Sentinel analytics.
 - SOC Automation Lab
 - AWS Cloud Fundamentals Lab
