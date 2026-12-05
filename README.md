@@ -4,6 +4,10 @@
 
 I am a recent Cybersecurity graduate from Western Governors University with hands-on experience in IT infrastructure, cloud security, and technical support, dedicated to solving complex problems and helping organizations improve their technology and security operations.
 
+## Featured Projects
+
+- [Microsoft Sentinel Detection Lab](https://github.com/RedDragon2026/azure-sentinel-detection-lab) — Investigating failed sign-ins with KQL in an Azure lab.
+
 ## Objective
 
 
@@ -13,12 +17,8 @@ My goal is to leverage my Bachelor’s degree in Cybersecurity and Information A
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="#">Azure Sentinel Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="#">Azure Sentinel Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | <a href="#">SOC Automation Lab</a>|
-| Incident Response Planning and Execution      | <a href="#">SOC Automation Lab</a>|
-| Case Management with TheHive                  | <a href="#">SOC Automation Lab</a>|
-| Scripting and Automation for Threat Mitigation | <a href="#">SOC Automation Lab</a>|
+| SIEM and authentication log analysis | [Microsoft Sentinel Detection Lab](https://github.com/RedDragon2026/azure-sentinel-detection-lab) |
+| Security automation, incident response, and case management | SOC Automation Lab (in progress) |
 
 ## Tools
 
@@ -57,15 +57,14 @@ My goal is to leverage my Bachelor’s degree in Cybersecurity and Information A
 <img src="https://img.shields.io/badge/-SSCP-006B3F?&style=for-the-badge&logo=ISC2&logoColor=white" />
 </div>
 
-## Projects
+## Projects in Progress
+
 - Microsoft Cloud Admin & Security Lab Projects
-- Azure Sentinel Detection Lab
 - SOC Automation Lab
 - AWS Cloud Fundamentals Lab
 - AWS Server Migration Case Study
 - Endpoint Security Detection Lab
 - Network Security Fundamentals Lab
-
 
 ## Experience
 
