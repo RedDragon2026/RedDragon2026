@@ -60,7 +60,7 @@ My goal is to leverage my Bachelor’s degree in Cybersecurity and Information A
 
 ## Projects in Progress
 
-- Microsoft Cloud Admin & Security Lab Projects
+- [Microsoft Entra ID & Azure Security Lab](projects/entra-azure-security-lab.md) — Graph PowerShell, report-only Conditional Access, Azure Bicep, and Sentinel analytics.
 - SOC Automation Lab
 - AWS Cloud Fundamentals Lab
 - AWS Server Migration Case Study
