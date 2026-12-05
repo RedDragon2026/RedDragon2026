@@ -7,6 +7,7 @@ I am a recent Cybersecurity graduate from Western Governors University with hand
 ## Featured Projects
 
 - [Microsoft Sentinel Detection Lab](https://github.com/RedDragon2026/azure-sentinel-detection-lab) — Investigating failed sign-ins with KQL in an Azure lab.
+- [Hyper-V Windows Infrastructure Lab](projects/hyperv-windows-infrastructure-lab.md) — PowerShell inventory, checkpoint review, and SHA-256 verification of a 30.2 GB archive transfer.
 
 ## Objective
 
